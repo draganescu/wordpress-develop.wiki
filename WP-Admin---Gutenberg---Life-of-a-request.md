@@ -52,51 +52,52 @@
 - initializeEditor is a function in edit-post package 
 - which calls register_core_blocks of block-library
 - and then starts the render tree:
-- Editor of edit-post gets settings, postID, postType, InitialEdits
-	- StrictMode of React
-		- EditorProvider of edit-post - providers are all wrapped in RegistryProvider, and Provide to RegistryConsumer
-			- BlockEditorProvider of editor
-				- SlotFillProvider of components
-					- DropZoneProvider
-						- Provider
-							- ErrorBoundary of React
-							- PostLockedModal
-							- ReusableBlocksButtons
-							- Layout
-								- FocusReturnProvider
-									- FullScreen
-									- BrowserURL
-									- UnsavedChanges
-									- AutosaveMonitor
-									- Header
-									- EditorNotices dismissable
-									- EditorNotices fixed
-									- EditorModeKBD
-									- KBD help modal
-									- Manage Blocks
-									- Post Publish Panel
-										- SettingsSidebar
-										- Sidebar.Slot (see SlotFillProvider and Reach Portals)
-									- Options
-										- Text
-										- VisualEditor
-											- BlockSelectionClearer
-											- VisualEditorKBD
-											- MultiSelectScroll
-											- WritingFlow (tabs, focus)
-												- ObserveTyping
-													- CopyHandler
-														- PostTitle
-														- BlockList
-															- AsyncModeProvider (?)
-															- _for each Block in Post_:
-																- BlockListBlock (clientID)
-																	- HoverArea
-																		- IgnoreNestedEvents
-																			- CrashBoundary
-																				- BlockEdit
-																					- BlockEditContextProvider
-																						- *BLOCK! (edit or save) Finally here we have the block thing editable and all*
-							   	 
-							   	 
+
+***
+	- Editor of edit-post gets settings, postID, postType, InitialEdits
+	  - StrictMode of React
+	    - EditorProvider of edit-post - providers are all wrapped in RegistryProvider, and Provide to RegistryConsumer
+	      - BlockEditorProvider of editor
+	        - SlotFillProvider of components
+	          - DropZoneProvider
+	            - Provider
+	              - ErrorBoundary of React
+	              - PostLockedModal
+	              - ReusableBlocksButtons
+	              - Layout
+	                - FocusReturnProvider
+	                  - FullScreen
+	                  - BrowserURL
+	                  - UnsavedChanges
+	                  - AutosaveMonitor
+	                  - Header
+	                  - EditorNotices dismissable
+	                  - EditorNotices fixed
+	                  - EditorModeKBD
+	                  - KBD help modal
+	                  - Manage Blocks
+	                  - Post Publish Panel
+	                    - SettingsSidebar
+	                    - Sidebar.Slot (see SlotFillProvider and Reach Portals)
+	                  - Options
+	                    - Text
+	                    - VisualEditor
+	                      - BlockSelectionClearer
+	                      - VisualEditorKBD
+	                      - MultiSelectScroll
+	                      - WritingFlow (tabs, focus)
+	                        - ObserveTyping
+	                          - CopyHandler
+	                            - PostTitle
+	                            - BlockList
+	                              - AsyncModeProvider (?)
+	                              - _for each Block in Post_:
+	                                - BlockListBlock (clientID)
+	                                  - HoverArea
+	                                    - IgnoreNestedEvents
+	                                      - CrashBoundary
+	                                        - BlockEdit
+	                                          - BlockEditContextProvider
+	                                            - *BLOCK! (edit or save) Finally here we have the block thing editable and all*
+	   	 
 React reminds me of SOAP and the huge nested calls it produced.
