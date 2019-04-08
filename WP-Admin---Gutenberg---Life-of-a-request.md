@@ -78,7 +78,7 @@
 	                  - Manage Blocks
 	                  - Post Publish Panel
 	                    - SettingsSidebar
-	                    - Sidebar.Slot (see SlotFillProvider and Reach Portals)
+	                    - Sidebar.Slot (see SlotFillProvider and React Portals)
 	                  - Options
 	                    - Text
 	                    - VisualEditor
