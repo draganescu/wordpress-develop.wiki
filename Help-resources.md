@@ -5,11 +5,17 @@ A much better alternative is to read the Readme.md files in each package in the 
 
 These are notable:
 
+*Editor architecture*
 https://github.com/WordPress/gutenberg/tree/master/packages/editor
+
+*WP abstraction on top of React*
 https://github.com/WordPress/gutenberg/tree/master/packages/element
+
+*WP data and core-data package to access state and the WP REST API*
 https://github.com/WordPress/gutenberg/tree/master/packages/data
 https://github.com/WordPress/gutenberg/tree/master/packages/core-data
 
+*The difference between the block-editor package, a generic block editor and edit-post which is the WP specific implementation of the block editor*
 https://github.com/WordPress/gutenberg/tree/master/packages/edit-post
 https://github.com/WordPress/gutenberg/tree/master/packages/block-editor
 
