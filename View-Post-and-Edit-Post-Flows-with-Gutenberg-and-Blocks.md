@@ -1,3 +1,5 @@
+This is an illustration of how the post with the block comments gets into either display or edit form. There are many [intermediary steps](https://github.com/draganescu/wordpress-develop/wiki/WP-Admin---Gutenberg---Life-of-a-request) which are skipped for brevity.
 
 ![Gutenberg Flow - View and Edit Post Flow with Gutenberg](https://user-images.githubusercontent.com/107534/55739210-42ac5b80-5a31-11e9-8d9e-cfd922b56320.jpg)
 
+The main takeaways are that on the display branch (Is Admin = no)  the blocks are either shown as they are or rendered using the SSR callbacks by do_blocks / parse_blocks WP core functions, while on the edit branch (Is Admin = yes) the post_content, which arrives in Gutenberg Editor package as initialEdits, is parsed in the data store and made available to the editor as a collection of blocks.
