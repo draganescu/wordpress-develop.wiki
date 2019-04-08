@@ -21,9 +21,5 @@ Things to note:
 1. The WP codebase is littered with register_block_type calls and plugins which add blocks simply add more register_block_type calls
 2. There is a huge amount of wrapping and nesting b/c in React abiding FP principles you always use a function to solve anything, and since components are functions, then you just wrap the content in your problem solved component/function which doesn't output anything, just passes down the solved problem.
 3. I don't think VUE or another framework would be able to support an editor with such a simple extensibility API 
-4. The simplicity creates a huge vocabulary which is specific to React, not JS! E.g. looking how the Gutenberg SPA gets to finally rendering a Block component, I looked at all kinds of components, all named like ... reasonably, when suddenly I found:
-
-`return createPortal( children, slot.node );`
-
-and I was like: "whaaa?, portal?" only to realise it is actually a React feature. You don't easily know which is custom Gutenberg code, WP package code and React code.
+4. The simplicity creates a huge vocabulary which is specific to React, not JS! E.g. looking how the Gutenberg SPA gets to finally rendering a Block component, I looked at all kinds of components, all named like ... reasonably, when suddenly I found: `return createPortal( children, slot.node );` and I was like: "whaaa?, portal?" only to realise it is actually a React feature. You don't easily know which is custom Gutenberg code, WP package code and React code.
 
