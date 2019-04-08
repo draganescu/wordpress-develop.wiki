@@ -9,7 +9,7 @@
 	- removes emoji detection (!)
 	- preloads common data from the API (has filter)
 		- calls each preload URI 
-		- builds a big array with preload data
+		- builds a big array with preload data _which is mostly data about the current post_
 		- wraps it into apiFetch - createPreloadingMiddleware
 	- inlines JS for all blocks
 		- which are taken from WP_Block_Type_Registry
