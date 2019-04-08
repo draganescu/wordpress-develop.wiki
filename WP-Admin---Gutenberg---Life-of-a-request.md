@@ -57,9 +57,12 @@
 	- Editor of edit-post gets settings, postID, postType, InitialEdits
 	  - StrictMode of React
 	    - EditorProvider of edit-post
-	    [ providers are all wrapped in RegistryProvider, and Provide to RegistryConsumer ]
-	    [ this is where the_content is parsed into blocks: the_content is initialEdits for the Editor and
-	      it is the Store which calls parse aka parseWithGrammar when the setupEditor action is invoked ]
+	    [ providers are all wrapped in RegistryProvider, 
+	      and Provide to RegistryConsumer ]
+	    [ this is where the_content is parsed into blocks:
+	      the_content is initialEdits for the Editor and
+	      it is the core/editor Store which calls 
+	      parse aka parseWithGrammar when the setupEditor action is invoked ]
 	      - BlockEditorProvider of editor
 	        - SlotFillProvider of components
 	          - DropZoneProvider
