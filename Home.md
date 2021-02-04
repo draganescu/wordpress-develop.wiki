@@ -9,4 +9,4 @@ This is a sort of Wiki, but not exactly, just my personal findings to refer to l
 * [Things which help when developing with Gutenberg](https://github.com/draganescu/wordpress-develop/wiki/Things-which-help-when-developing-with-Gutenberg)
 * [Help resources](https://github.com/draganescu/wordpress-develop/wiki/Help-resources)
 
-* [Full site editing](https://github.com/draganescu/wordpress-develop/wiki/fse)
+* [Full site editing](https://github.com/draganescu/wordpress-develop/wiki/The-anatomy-of-a-block-based-theme)
